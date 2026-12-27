@@ -9,4 +9,4 @@
 - Published 21 resources across 5 sections: Describe a delivery; Version files and splits; Follow a record through a pipeline; Validate a batch; Privacy review.
 - Added a starting example, selection criteria and a process for reporting corrections.
 
-Dipankar Sarkar — project direction. AI-assisted research and editing.
+[Dipankar Sarkar](https://github.com/dipankar) — project direction. AI-assisted research and editing.
