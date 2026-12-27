@@ -50,6 +50,8 @@ A reviewer withdraws one example. Can you find every training split, derived lab
 - [TensorFlow Privacy](https://github.com/tensorflow/privacy) - Study private optimization and its effect on training utility.
 - [Google differential privacy](https://github.com/google/differential-privacy) - Compare mechanisms for releasing statistics while limiting individual contributions.
 
+**Try a delivery check.** Follow [The Data Merchants, Chapter 9](https://github.com/ipto-ai/the-data-merchants#try-chapter-9-with-the-tools) and [change one invoice amount in a copy](https://github.com/ipto-ai/dmt-cli#check-the-delivery-from-the-data-merchants). The fingerprint catches the edit. Which records would you need to identify every training run that used the earlier version?
+
 ## Related lists
 
 [RL Environments](https://github.com/ipto-ai/awesome-rl-environments#readme) · [Human Feedback](https://github.com/ipto-ai/awesome-human-feedback#readme) · [Agent Evaluation](https://github.com/ipto-ai/awesome-agent-evaluation#readme)
