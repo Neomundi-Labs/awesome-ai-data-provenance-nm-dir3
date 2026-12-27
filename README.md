@@ -61,3 +61,5 @@ A reviewer withdraws one example. Can you find every training split, derived lab
 Maintained by [Dipankar Sarkar](https://github.com/dipankar) and [IPTO](https://github.com/ipto-ai) contributors. IPTO builds [dmt-cli](https://github.com/ipto-ai/dmt-cli) and has an interest in this field. Selection and descriptions were prepared with AI assistance. Linked projects and datasets have their own terms. Inclusion does not establish permission to train on a dataset.
 
 [Suggest a resource](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [Release plan](RELEASES.md) · [CC0](LICENSE)
+
+[Shared IPTO roadmap](https://github.com/ipto-ai/.github/blob/main/ROADMAP.md#one-delivery-across-11-projects) · [Trace a signed shard to its permission and correction records](https://github.com/ipto-ai/awesome-ai-data-provenance/issues/3)
